@@ -1,5 +1,3 @@
-# Guide de démarrage utilisateur
-
 # SRU-Software CLI Documentation
 
 Welcome to the **SRU-Software** CLI project. <br/>
