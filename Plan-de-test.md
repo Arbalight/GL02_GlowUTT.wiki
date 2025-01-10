@@ -1,1 +1,0 @@
-[Lien du plan de test](https://docs.google.com/document/d/1BRePiCU-BYYcLy0eYzctxYZD24L9P52_EAp6tBeBlXo/edit?usp=sharing)

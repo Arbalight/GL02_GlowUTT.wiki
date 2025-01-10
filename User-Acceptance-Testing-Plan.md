@@ -1,0 +1,1 @@
+[Link of the User Acceptance Testing Plan](https://docs.google.com/document/d/1BRePiCU-BYYcLy0eYzctxYZD24L9P52_EAp6tBeBlXo/edit?usp=sharing)
