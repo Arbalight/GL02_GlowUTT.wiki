@@ -1,18 +1,18 @@
-# SRU-Software CLI Documentation
+# Documentation de SRU-Software CLI 
 
-Welcome to the **SRU-Software** CLI project. <br/>
-This tool is a school project which helps to manage and analyze course sessions, room availability, and scheduling data from a local database.
+Bienvenue sur le projet **SRU-Software CLI**. <br/>
+Cet outil est un projet scolaire qui permet de gérer et d'analyser les sessions de cours, la disponibilité des salles et les données de planification à partir d'une base de données locale.
 
-## Requirements / Installation
+## Exigences / Installation
 
-To use this tool, you will need NodeJS installed on your computer. <br/>
-Then you can clone this repository in the `main` branch. <br/>
-Now open a terminal and move into the project directory, then press this following command to install project depencies :
+Pour utiliser cet outil, vous devez installer NodeJS sur votre ordinateur. <br/>
+Ensuite, vous pouvez cloner ce dépôt dans la branche `main`. <br/>
+Ouvrez maintenant un terminal et placez-vous dans le répertoire du projet, puis appuyez sur la commande suivante pour installer les dépendances du projet :
 ```bash
 npm install
 ```
 
-You will need the folowing framework from NodeJS to use this application :
+Vous aurez besoin des frameworks NodeJS suivants pour utiliser cette application :
 * [caporal](https://caporal.io/guide/)
 ```bash
 npm install @caporal/core
@@ -26,11 +26,11 @@ npm install --save-dev jasmine
 npm install ical
 ```
 
-Once finished, you can use the tool with using program entry point `main.js` :
+Une fois terminé, vous pouvez utiliser l'outil en utilisant le point d'entrée du programme, `main.js` :
 ```bash
 node src/main.js <command>
 ```
-or moved into the src folder to directely access to the `main.js` :
+ou vous déplacez dans le dossier src pour accéder directement au `main.js` : 
 ```bash
 cd src
 node main.js <command>
