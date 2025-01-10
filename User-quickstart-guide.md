@@ -13,13 +13,17 @@ npm install
 ```
 
 You will need the folowing framework from NodeJS to use this application :
-* caporal 
+* [caporal](https://caporal.io/guide/)
 ```bash
 npm install @caporal/core
 ```
-* jasmine
+* [jasmine](https://jasmine.github.io/pages/getting_started.html)
 ```bash
 npm install --save-dev jasmine
+```
+* [ical](https://www.npmjs.com/package/ical)
+```bash
+npm install ical
 ```
 
 Once finished, you can use the tool with using program entry point `main.js` :
