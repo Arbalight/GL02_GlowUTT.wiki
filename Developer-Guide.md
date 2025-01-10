@@ -1,20 +1,20 @@
-# Organisation du programme
+# Source code organization
 
-Le programme est composé de plusieurs fichiers et dossier :
-- `main.js`, contenant les commandes du programme qui tourne via caporal
-- `CruParser.js`, le parseur qui extrait les données des fichiers `.cru`
-- `course.js` et `session.js`, contenu dans le dossier `model`, qui contiennent les classes respectives
-- `cru_tools.js`, contenu dans le dossier `core`, qui définit les fonctions utilisées dans le `main.js`
-- `parser_spec.js`, contenu dans le dossier `spec`, qui définit les tests unitaires
+The program consists of several files and directories:
+- `main.js`,  containing the commands for the program running via caporal
+- `CruParser.js`, the parser that extracts data from `.cru` files
+- `course.js` and `session.js`, inside the `model` directory, which contain the respective classes
+- `cru_tools.js`, contained in the `core` directory, which defines the functions used in the `main.js` file
+- `parser_spec.js`, contained in the `spec` directory, which defines the unit tests
 
-## Dépendances
+## Dependencies
 
-Le projet fait appel à plusieurs bibliothèques et framework : 
-- FileSystem `fs`: lecture et écriture de fichiers
-- Path `path` : pour travailler avec le path du projet et de ses fichiers
-- OS `os` : obtenir le path du dossier `home`de l'ordinateur
-- ical `ical` : création d'objet ical et de fichier `.ical`
-- [Caporal](https://caporal.io/guide/) permettant de créer des applications via ligne de commande
-- [Jasmine](https://jasmine.github.io/setup/nodejs.html) pour les tests unitaires
+The project calls on several libraries and frameworks: 
+- FileSystem `fs`: reading and writing files
+- Path `path` : working with the project's path
+- OS `os` : get the path of the computer's `home` directory
+- ical `ical` : creations of the ical object and `.ical` files
+- [Caporal](https://caporal.io/guide/) for creating command-line applications
+- [Jasmine](https://jasmine.github.io/setup/nodejs.html) for unit tests
 
-# Pistes d'évolution à moyen terme
+# Near future evolution direction
