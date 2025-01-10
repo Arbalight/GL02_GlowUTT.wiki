@@ -116,7 +116,7 @@ npm install
 - **main.js** : gestion des différentes commandes qui peuvent être entrées par les utilisateurs
 
 
-### Documentation des framework : 
+### Documentation des framework utiles :
 - [caporal](https://caporal.io/guide/)
 - [jasmine](https://jasmine.github.io/pages/getting_started.html)
 - [ical](https://www.npmjs.com/package/ical)
