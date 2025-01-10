@@ -108,8 +108,6 @@ Exports all sessions for specified courses into an iCalendar file. <br/>
 
 **Arguments**  
 - `[course..]` - Names of the courses to export, for example: LE02, NF16, ... <br/>
-
-**Options (Obligatory)**  
 - `-stdy, --start-day <startDay>` - The start day for the calendar export in French, for example: Mardi
 - `-endy, --end-day <endDay>` - The end day for the calendar export in French, for example: Jeudi <br/>
 
