@@ -115,6 +115,15 @@ npm install
 - **session.js** :  Classe de gestion des sessions.
 - **main.js** : gestion des différentes commandes qui peuvent être entrées par les utilisateurs
 
+
+### Documentation des framework : 
+- [caporal](https://caporal.io/guide/)
+- [jasmine](https://jasmine.github.io/pages/getting_started.html)
+- [ical](https://www.npmjs.com/package/ical)
+- [fs](https://nodejs.org/api/fs.html)
+- [os](https://nodejs.org/api/os.html)
+- [path](https://nodejs.org/api/path.html)
+
 ### Test Local
 
 Utilisez `data/ab/edt.cru` pour tester les fonctionnalités.
