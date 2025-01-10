@@ -12,7 +12,7 @@ The program consists of several files and directories:
 The project calls on several libraries and frameworks: 
 - FileSystem `fs`: reading and writing files
 - Path `path` : working with the project's path
-- OS `os` : get the path of the computer's `home` directory
+- OS `os` : getting the path of the computer's `home` directory
 - ical `ical` : for creating ical objects and `.ical` files
 - [Caporal](https://caporal.io/guide/) for creating command-line applications
 - [Jasmine](https://jasmine.github.io/setup/nodejs.html) for unit tests
