@@ -35,7 +35,10 @@ Le projet utilise les dépendances suivantes :
 - [@caporal/core](https://www.npmjs.com/package/@caporal/core) : Gère les commandes de ligne de commande (CLI) avec des fonctionnalités avancées comme les arguments et options.
 - [fs](https://www.npmjs.com/package/fs) : Fournit des outils de base pour la manipulation des fichiers et répertoires.
 - [ical.js](https://www.npmjs.com/package/ical.js) : Gère la création et la manipulation de fichiers iCalendar.
-- [jasmine](https://www.npmjs.com/package/jasmine) : Framework de tests unitaires pour Node.js.
+- [jasmine](https://www.npmjs.com/package/jasmine) : Framework de tests unitaires pour Node.js.^
+
+Si besoin, deux autres librairies utilisés :
+
 - [os](https://nodejs.org/api/os.html)
 - [path](https://nodejs.org/api/path.html)
 
