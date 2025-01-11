@@ -12,7 +12,7 @@ Now open a terminal and move into the project directory, then press this followi
 npm install
 ```
 
-You will need the folowing framework from NodeJS to use this application :
+You will need the folowing dependencies to use this application :
 * [caporal](https://caporal.io/guide/)
 ```bash
 npm install @caporal/core
