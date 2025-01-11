@@ -25,6 +25,10 @@ npm install --save-dev jasmine
 ```bash
 npm install ical
 ```
+* [prompt-sync](https://www.npmjs.com/package/prompt-sync)
+```bash
+npm install prompt-sync
+```
 
 Une fois terminé, vous pouvez utiliser l'outil en utilisant le point d'entrée du programme, `main.js` :
 ```bash
