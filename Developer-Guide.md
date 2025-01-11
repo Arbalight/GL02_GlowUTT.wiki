@@ -36,6 +36,7 @@ Le projet utilise les dépendances suivantes :
 - [fs](https://www.npmjs.com/package/fs) : Fournit des outils de base pour la manipulation des fichiers et répertoires.
 - [ical.js](https://www.npmjs.com/package/ical.js) : Gère la création et la manipulation de fichiers iCalendar.
 - [jasmine](https://www.npmjs.com/package/jasmine) : Framework de tests unitaires pour Node.js.^
+- [prompt-sync](https://www.npmjs.com/package/prompt-sync) : permet au programme de recevoir de l'input utilisateur.
 
 Si besoin, deux autres librairies utilisés :
 
