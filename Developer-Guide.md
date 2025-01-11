@@ -36,6 +36,8 @@ Le projet utilise les dépendances suivantes :
 - [fs](https://www.npmjs.com/package/fs) : Fournit des outils de base pour la manipulation des fichiers et répertoires.
 - [ical.js](https://www.npmjs.com/package/ical.js) : Gère la création et la manipulation de fichiers iCalendar.
 - [jasmine](https://www.npmjs.com/package/jasmine) : Framework de tests unitaires pour Node.js.
+- [os](https://nodejs.org/api/os.html)
+- [path](https://nodejs.org/api/path.html)
 
 ## 4. Normes de Codage
 Pour maintenir la qualité et la cohérence du code :
@@ -114,15 +116,6 @@ npm install
 - **course.js** : Classe de gestion des cours.
 - **session.js** :  Classe de gestion des sessions.
 - **main.js** : gestion des différentes commandes qui peuvent être entrées par les utilisateurs
-
-
-### Documentation des framework utiles :
-- [caporal](https://caporal.io/guide/)
-- [jasmine](https://jasmine.github.io/pages/getting_started.html)
-- [ical](https://www.npmjs.com/package/ical)
-- [fs](https://nodejs.org/api/fs.html)
-- [os](https://nodejs.org/api/os.html)
-- [path](https://nodejs.org/api/path.html)
 
 ### Test Local
 
